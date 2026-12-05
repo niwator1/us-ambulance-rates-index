@@ -19,3 +19,7 @@ Every rate listed on the site is traced directly to its primary government ordin
 
 ## Disclaimer
 General informational index compiled from public government documents. Not medical, legal, or insurance advice. In an emergency, call 911.
+
+## Machine-Readable CSV Dataset (CC BY 4.0)
+
+- [`us-ambulance-rates-2026.csv`](./us-ambulance-rates-2026.csv) — Official U.S. municipal ground ambulance base rates (BLS/ALS/ALS2), loaded mileage fees, and verified source URLs compiled by [AmbulanceFeeGuide.com](https://ambulancefeeguide.com/).
