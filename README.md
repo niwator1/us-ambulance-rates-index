@@ -1,16 +1,22 @@
 # U.S. Ground Ambulance Official Rate Index (2026)
 
-An open reference index to **38 verified official U.S. city, county, fire-district, and state ground ambulance rate schedules** (78 total pages across official fee schedules, 2026 Federal Medicare benchmark comparisons, 8 municipal billing guides, 2 free dispute/negotiation tools, and state balance-billing laws), curated by **[Ambulance Fee Guide](https://ambulancefeeguide.com/)**.
+An open reference index to **38 verified official U.S. city, county, fire-district, and state ground ambulance rate schedules** (82 total pages across official fee schedules, our first-party 2026 statistical report, 2026 Federal Medicare benchmark comparisons, 8 municipal billing guides, 2 free dispute/negotiation tools, state hubs, and balance-billing laws), curated by **[Ambulance Fee Guide](https://ambulancefeeguide.com/)**.
 
 Every rate listed on the site is traced directly to its primary government ordinance, county resolution, or state agency document with a SHA-256 file fingerprint.
 
-## Core Guides, Rankings & Free Audit Tools
+## 2026 First-Party Statistical Report & Benchmarks
+- **[2026 U.S. Ground Ambulance Rates Report (Official Schedules vs. Medicare Benchmarks)](https://ambulancefeeguide.com/2026-us-ambulance-rates-report/)** — Dynamically aggregated statistical study of 38 verified official schedules (187 current rows across 15 states and DC): BLS/ALS1/ALS2/mileage medians and extremes, official-vs-Medicare markup multiples (`3.6x–4.4x`), treat-no-transport (TNT / A0998) fee distribution, state balance-billing protections, and a copyable citation block.
+
+## Core Guides, State Hubs & Free Audit Tools
 - **[Compare All 38 Official Schedules](https://ambulancefeeguide.com/compare/)** — Filterable table of verified billed rates, 2026 Medicare benchmarks (HCPCS A0429/A0427/A0425), legal rate caps, and printable PDF bill audit summary card.
 - **[Most Expensive Ambulance Cities in the U.S. (2026)](https://ambulancefeeguide.com/most-expensive-ambulance-cities/)** — Data-backed ranking of municipal BLS/ALS base rates and per-mile charges.
 - **[Free Ambulance Bill Negotiation Letter Generator](https://ambulancefeeguide.com/ambulance-bill-negotiation-letter/)** — Build a tailored itemized billing & Medicare benchmark negotiation letter in under 60 seconds.
 - **[Treat-No-Transport (TNT) Fee Checker](https://ambulancefeeguide.com/treat-no-transport-fee/)** — Check whether a municipal or private EMS agency can legally charge when no hospital transport occurred.
-- **[California Ambulance Cost (2026)](https://ambulancefeeguide.com/california/)** — 15 verified California city, county, and fire-district schedules + AB 716 balance-billing protections.
+- **[California Ambulance Cost (2026)](https://ambulancefeeguide.com/california/)** — 15 verified California city, county, and fire-district schedules + AB 716 (`HSC §1371.56`) balance-billing protections.
+- **[Texas Ambulance Cost (2026)](https://ambulancefeeguide.com/texas/)** — 4 verified Texas official schedules (Houston, Dallas, Plano, Travis County ESD No. 2) + Texas SB 2476 / SB 916 balance-billing check.
+- **[Oklahoma Ambulance Cost (2026)](https://ambulancefeeguide.com/oklahoma/)** — Official Oklahoma City and Tulsa (EMSA) base, mileage, and $500 treat-no-transport schedules vs. 2026 CMS Medicare benchmarks.
 - **[Arizona Ambulance Cost (2026)](https://ambulancefeeguide.com/arizona/)** — Official ADHS 10-city ground ambulance rate comparison (BLS, ALS, and per-mile caps).
+- **[Ambulance Cost by State Index](https://ambulancefeeguide.com/ambulance-cost-by-state/)** — State-by-state directory of verified municipal, county, and statewide schedules.
 - **[Ambulance Cost With Insurance](https://ambulancefeeguide.com/ambulance-cost-with-insurance/)** — How deductibles, copays, out-of-network ground ambulance billing, and state laws (CA, NY, TX, IL) work.
 - **[How to Dispute an Ambulance Bill](https://ambulancefeeguide.com/dispute-ambulance-bill/)** & **[Dispute Scenarios](https://ambulancefeeguide.com/ambulance-bill-dispute-scenarios/)** — Practical checklist for checking itemized HCPCS codes, loaded mileage, and local caps.
 - **[Bill Audit & Appeal Packages](https://ambulancefeeguide.com/pricing/)** — Free bill audit summary card + one-time itemized dispute & escalation templates.
