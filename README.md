@@ -1,6 +1,6 @@
 # U.S. Ground Ambulance Official Rate Index (2026)
 
-An open reference index to **38 verified official U.S. city, county, fire-district, and state ground ambulance rate schedules** (82 total pages across official fee schedules, our first-party 2026 statistical report, 2026 Federal Medicare benchmark comparisons, 8 municipal billing guides, 2 free dispute/negotiation tools, state hubs, and balance-billing laws), curated by **[Ambulance Fee Guide](https://ambulancefeeguide.com/)**.
+An open reference index to **38 verified official U.S. city, county, fire-district, and state ground ambulance rate schedules** (83 total pages across official fee schedules, our first-party 2026 statistical report, 2026 Federal Medicare benchmark comparisons, 8 municipal billing guides, 2 free dispute/negotiation tools, state hubs, and balance-billing laws), curated by **[Ambulance Fee Guide](https://ambulancefeeguide.com/)**.
 
 Every rate listed on the site is traced directly to its primary government ordinance, county resolution, or state agency document with a SHA-256 file fingerprint.
 
@@ -17,7 +17,8 @@ Every rate listed on the site is traced directly to its primary government ordin
 - **[Oklahoma Ambulance Cost (2026)](https://ambulancefeeguide.com/oklahoma/)** — Official Oklahoma City and Tulsa (EMSA) base, mileage, and $500 treat-no-transport schedules vs. 2026 CMS Medicare benchmarks.
 - **[Arizona Ambulance Cost (2026)](https://ambulancefeeguide.com/arizona/)** — Official ADHS 10-city ground ambulance rate comparison (BLS, ALS, and per-mile caps).
 - **[Ambulance Cost by State Index](https://ambulancefeeguide.com/ambulance-cost-by-state/)** — State-by-state directory of verified municipal, county, and statewide schedules.
-- **[Ambulance Cost With Insurance](https://ambulancefeeguide.com/ambulance-cost-with-insurance/)** — How deductibles, copays, out-of-network ground ambulance billing, and state laws (CA, NY, TX, IL) work.
+- **[Ambulance Cost With Insurance (2026 Carrier Quick-Lookup)](https://ambulancefeeguide.com/ambulance-cost-with-insurance/)** — Out-of-pocket breakdown for BCBS, UnitedHealthcare, Aetna, Cigna, and Medicare Part B, plus deductibles, copays, out-of-network ground ambulance billing, and state laws (CA, NY, TX, IL).
+- **[Ambulance Bill in Collections & Credit Report Protection Guide](https://ambulancefeeguide.com/ambulance-bill-collections-credit-report/)** — 30-day FDCPA/CFPB debt validation checklist, $500 and 1-year medical debt credit reporting rules, and negotiation escalation steps.
 - **[How to Dispute an Ambulance Bill](https://ambulancefeeguide.com/dispute-ambulance-bill/)** & **[Dispute Scenarios](https://ambulancefeeguide.com/ambulance-bill-dispute-scenarios/)** — Practical checklist for checking itemized HCPCS codes, loaded mileage, and local caps.
 - **[Bill Audit & Appeal Packages](https://ambulancefeeguide.com/pricing/)** — Free bill audit summary card + one-time itemized dispute & escalation templates.
 - **[Open CSV Dataset](https://ambulancefeeguide.com/data/)** & **[Site Changelog](https://ambulancefeeguide.com/changelog/)** — Downloadable structured dataset (`rates.csv`) with official source URLs and effective dates.
